@@ -354,7 +354,7 @@ def figure(runs: list[dict], out: Path, *, note: str = "") -> Path:
     fig.savefig(out, bbox_inches="tight", metadata={
         "Title": title + (f" ({bench})" if bench else ""),
         "Description": cap,
-        "Software": "dflash-joint-budget scripts/analyze.py",
+        "Software": "vlc scripts/analyze.py",
     })
     plt.close(fig)
 
