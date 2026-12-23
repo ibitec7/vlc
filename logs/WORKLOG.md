@@ -200,3 +200,17 @@ commits: 72925a0, 1bfa599, 24ca5fb, 7d5da11
   committed artifact.
 - note: `docs/RESULTS.md` F20 now points at `docs/PRUNING.md`; the verdict line is unchanged
   (`QUANTIZATION FREE, PRUNING REFUTED, H10, H11 N/A on this kernel stack`).
+
+## 2026-12-23T16:09Z — repo renamed to vlc; README rewritten from the report; report figures added
+
+- worked: README.md replaced the pre-experiment proposal text (stale: "GPU experiments: not started",
+  projected gains) with the final state: VLC named as the method, the negative H4-VLC verdict stated
+  first, the measured load table, the composed VLC range 1.18-1.41x, and the drafter-compression result.
+  Every number cross-checked against `docs/RESULTS-VLC.md`, `results/aggregate.csv` and `docs/RESULTS.md`.
+- worked: `scripts/figures_report.py` draws the report's two figures from committed measurements only
+  (`results/A0,A1_math500_c*_s0.json` and `accept_math500_sweep.json`): fig7 throughput/AR vs concurrency,
+  fig8 acceptance vs draft width and verify window. Rendered and checked; cells match the report.
+- worked: `pyproject.toml` and `uv.lock` project name set to `vlc`; `uv run pytest -q` 124 passed.
+- worked: added the previously untracked `DFlash_report.pdf` to the repo; GitHub repo renamed
+  `ibitec7/dflash-joint-budget` -> `ibitec7/vlc` (old URL redirects), local dir renamed to
+  `~/uni/vlc`, origin URL updated and pushed.

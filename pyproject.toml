@@ -1,7 +1,7 @@
 [project]
-name = "dflash-joint-budget"
+name = "vlc"
 version = "0.1.0"
-description = "Course project: critique of DFlash (arXiv 2602.06036) and a joint draft-width / verify-length budget controller for block-diffusion speculative decoding"
+description = "Verify-Length Control (VLC) for DFlash block-diffusion speculative decoding: critique, pre-registered test, and drafter-compression study"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
