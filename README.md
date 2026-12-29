@@ -1,4 +1,4 @@
-# VLC — Verify-Length Control for DFlash block-diffusion speculative decoding
+# VLC: Verify-Length Control for DFlash block-diffusion speculative decoding
 
 Course project (undergraduate ML, group): a critique of **DFlash** (arXiv 2602.06036, ICML 2026), a
 pre-registered test of **VLC (Verify-Length Control)** as the replacement for DFlash's block-size
